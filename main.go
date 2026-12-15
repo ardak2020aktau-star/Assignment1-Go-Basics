@@ -1,7 +1,7 @@
 package main
 
-import "github.com/ardak2020aktau-star/assignment1/library"
+import "github.com/ardak2020aktau-star/assignment1/shapes"
 
 func main() {
-	library.RunMenu()
+	shapes.RunDemo()
 }
